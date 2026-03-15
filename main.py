@@ -6,7 +6,8 @@ from modules import (
 )
 
 MY_PATH = r'C:\Users\Nikita\Desktop\python_learning\Inventory project'
-
+###note###
+###first run open_text file to create the "DBes"###
 #--input section general--#
 
 class InventoryManager():
